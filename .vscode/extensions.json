@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "rangav.vscode-thunder-client",
+    "esbenp.prettier-vscode",
+    "mikestead.dotenv",
+    "waderyan.nodejs-extension-pack",
+    "cweijan.vscode-mysql-client2"
+  ]
+}
